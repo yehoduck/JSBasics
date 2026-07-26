@@ -3,10 +3,10 @@ const amount = Number(prompt('Введіть кількість'))
 let totalCost = price * amount
 let discount = 0
 
-if (totalCost >= 500) {
-    discount = 3
-} else if (totalCost >= 800) {
+if (totalCost >= 800) {
     discount = 5
+} else if (totalCost >= 500) {
+    discount = 3
 }
 
 totalCost = totalCost - (totalCost * discount / 100)
