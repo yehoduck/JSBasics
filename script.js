@@ -9,8 +9,10 @@ if (totalCost >= 500) {
     discount = 5
 }
 
-if (price && amount >= 1) {
-    alert('Вартість замовлення: ' + price * amount)
+totalCost = totalCost - (totalCost * discount / 100)
+
+if (totalCost >= 1) {
+    alert('Вартість замовлення: ' + totalCost)
 } else {
     alert('Виникла помилка.')
 }
