@@ -13,6 +13,7 @@ if (isStudent) {
         console.log('Спеціальність: ' + specialty)
         console.log('Курс: ' + course)
         console.log('Середній бал: ' + GPA)
+        console.log(typeof name, typeof surname, typeof specialty, typeof course, typeof GPA)
         if (name && surname && specialty && course && GPA) {
             alert('Доступ надано')
         } else {
@@ -30,4 +31,3 @@ if (isStudent) {
     }
 }
 
-console.log(typeof name, typeof surname, typeof specialty, typeof course, typeof GPA)
