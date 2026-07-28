@@ -1,7 +1,5 @@
 let isStudent = confirm('Ви студент?')
 
-let isMentor = confirm('Ви ментор?')
-
 if (isStudent === true) {
     let hasPaid = confirm('Ви оплатили навчання?')
     if (hasPaid === true) {
@@ -16,8 +14,19 @@ if (isStudent === true) {
         console.log('Курс: ' + course)
         console.log('Середній бал: ' + GPA)
         if (name && surname && specialty && course && GPA) {
-            console.log('Доступ надано')
-        } 
+            alert('Доступ надано')
+        } else {
+            alert('У доступі відмовлено')
+        }
+    } else { 
+        alert('У доступі відмовлено')
+    }
+} else {
+    let isMentor = confirm('Ви ментор?')
+    if (isMentor === true) {
+        alert('Доступ надано')
+    } else {
+        alert('У доступі відмовлено')
     }
 }
 
