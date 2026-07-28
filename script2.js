@@ -1,3 +1,6 @@
+let isStudent = confirm('Ви студент?')
+let hasPaid = confirm('Ви оплатили навчання?')
+let isMentor = confirm('Ви ментор?') 
 const name = String(prompt("Ваше ім'я"))
 const surname = String(prompt("Ваше прізвище"))
 const specialty = String(prompt("Ваша спеціальність"))
@@ -9,3 +12,6 @@ console.log('Спеціальність: ' + specialty)
 console.log('Курс: ' + course)
 console.log('Середній бал: ' + GPA)
 console.log(typeof name, typeof surname, typeof specialty, typeof course, typeof GPA)
+if (isStudent && hasPaid === true) {
+    
+}
